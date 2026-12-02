@@ -1,0 +1,14 @@
+{
+  "source_video_id": "GYkg957wMsA",
+  "source_platform": "youtube",
+  "source_interval_us": {
+    "start_us": 1372000000,
+    "end_us": 1458000000
+  },
+  "duration_ms": 86043,
+  "width": 3840,
+  "height": 2160,
+  "frame_rate": "30/1",
+  "video_codec": "h264",
+  "audio_codec": "aac"
+}

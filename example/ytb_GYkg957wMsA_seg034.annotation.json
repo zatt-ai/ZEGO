@@ -1,0 +1,22 @@
+{
+  "tool": "round applicator and stencils",
+  "view": "overhead",
+  "error": null,
+  "model": "gpt-6-astra",
+  "usage": {
+    "total_tokens": 6389,
+    "prompt_tokens": 6135,
+    "completion_tokens": 254
+  },
+  "action": "Stencil paint",
+  "object": "painted surface",
+  "status": "annotated",
+  "caption": "Hold patterned stencils against a painted surface and dab paint through them with a round applicator, changing stencils between patterns.",
+  "annotated_at": "2026-11-24T04:18:09+00:00",
+  "has_watermark": false,
+  "prompt_sha256": "4c22aeb4eb6337720f32076f2aac3ff8ff3858109f74886017e7c9ccc198f47e",
+  "rejection_code": null,
+  "elapsed_seconds": 8.091,
+  "has_multiple_views": false,
+  "has_hardcoded_subtitles": false
+}

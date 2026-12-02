@@ -1,0 +1,22 @@
+{
+  "tool": "wooden spoon",
+  "view": "overhead",
+  "error": null,
+  "model": "gpt-6-astra",
+  "usage": {
+    "total_tokens": 6400,
+    "prompt_tokens": 6135,
+    "completion_tokens": 265
+  },
+  "action": "Mix dough",
+  "object": "dough",
+  "status": "annotated",
+  "caption": "Stir and fold dough in a green bowl with a wooden spoon while steadying the bowl.",
+  "annotated_at": "2026-11-24T12:58:54+00:00",
+  "has_watermark": false,
+  "prompt_sha256": "4c22aeb4eb6337720f32076f2aac3ff8ff3858109f74886017e7c9ccc198f47e",
+  "rejection_code": null,
+  "elapsed_seconds": 11.345,
+  "has_multiple_views": false,
+  "has_hardcoded_subtitles": false
+}

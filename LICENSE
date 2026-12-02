@@ -1,0 +1,49 @@
+ZEGO Dataset License (Non-Commercial Research)
+
+Copyright (c) 2026 ZETTA TECH PTE. LTD. All rights reserved.
+
+1. What this license covers.
+"ZEGO" means the metadata, hand and face perception records, annotations,
+documentation and example files published by ZETTA TECH PTE. LTD. ("Zetta")
+in the zatt-ai/ZEGO repository. ZEGO does not contain video or audio files.
+
+2. Permitted use.
+Zetta makes ZEGO available for non-commercial research purposes only.
+"Non-commercial" means not primarily intended for or directed towards
+commercial advantage or monetary compensation. "Research purposes" means
+study, teaching, and non-commercial research, testing or validation.
+
+3. Commercial use.
+No commercial license is granted, expressly or by implication. Commercial use
+requires a separate written agreement with Zetta. Contact: contact@zatt.ai.
+
+4. Source videos.
+ZEGO refers to videos hosted on third-party platforms by source identifier
+and time interval. Those videos belong to their respective owners, and this
+license grants no rights in them. When you access or use a source video, you
+are responsible for complying with the hosting platform's terms of service,
+the license chosen by the video's owner, and applicable law.
+
+5. Third-party tools.
+Parts of ZEGO were produced with third-party models and tools, which are
+named in the dataset card. Your use of those parts must also respect any
+terms that apply to the outputs of those tools.
+
+6. Redistribution.
+You may redistribute ZEGO, in whole or in part, only for the purposes
+permitted in Section 2, and only together with this license text and the
+copyright notice above.
+
+7. Removal requests.
+Zetta removes entries from ZEGO on verified request from creators or
+rightsholders. If you keep or redistribute copies of ZEGO, you agree to
+delete entries that have been removed from the current release.
+
+8. No warranty and limitation of liability.
+ZEGO is provided "as is", without warranty of any kind, express or implied,
+including warranties of title, non-infringement, merchantability and fitness
+for a particular purpose. In no event will Zetta be liable for any damages or
+losses arising from ZEGO or from your use of it.
+
+9. Termination.
+This license ends automatically if you breach any of its terms.

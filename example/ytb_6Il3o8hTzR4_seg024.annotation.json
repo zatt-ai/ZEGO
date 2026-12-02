@@ -1,0 +1,22 @@
+{
+  "tool": null,
+  "view": "first_person",
+  "error": null,
+  "model": "gpt-6-astra",
+  "usage": {
+    "total_tokens": 6493,
+    "prompt_tokens": 6135,
+    "completion_tokens": 358
+  },
+  "action": "Turn",
+  "object": "Glass jar",
+  "status": "annotated",
+  "caption": "Turn a glass jar in both hands, then set it upright on the workbench.",
+  "annotated_at": "2026-11-23T20:05:02+00:00",
+  "has_watermark": false,
+  "prompt_sha256": "4c22aeb4eb6337720f32076f2aac3ff8ff3858109f74886017e7c9ccc198f47e",
+  "rejection_code": null,
+  "elapsed_seconds": 16.451,
+  "has_multiple_views": false,
+  "has_hardcoded_subtitles": false
+}

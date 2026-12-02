@@ -1,0 +1,22 @@
+{
+  "tool": null,
+  "view": "first_person",
+  "error": null,
+  "model": "gpt-6-astra",
+  "usage": {
+    "total_tokens": 5076,
+    "prompt_tokens": 4880,
+    "completion_tokens": 196
+  },
+  "action": "Peel off labels",
+  "object": "Adhesive labels",
+  "status": "annotated",
+  "caption": "Peel small adhesive labels from a plastic container lid and gather the removed pieces between the fingers.",
+  "annotated_at": "2026-11-24T03:01:42+00:00",
+  "has_watermark": false,
+  "prompt_sha256": "4c22aeb4eb6337720f32076f2aac3ff8ff3858109f74886017e7c9ccc198f47e",
+  "rejection_code": null,
+  "elapsed_seconds": 13.659,
+  "has_multiple_views": false,
+  "has_hardcoded_subtitles": false
+}

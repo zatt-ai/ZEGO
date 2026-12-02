@@ -1,0 +1,22 @@
+{
+  "tool": "hot glue gun",
+  "view": "overhead",
+  "error": null,
+  "model": "gpt-6-astra",
+  "usage": {
+    "total_tokens": 6383,
+    "prompt_tokens": 6135,
+    "completion_tokens": 248
+  },
+  "action": "Attach flower center",
+  "object": "black flower center",
+  "status": "annotated",
+  "caption": "Position a black center on a yellow artificial flower, then apply hot glue and press the center into place.",
+  "annotated_at": "2026-11-23T18:51:32+00:00",
+  "has_watermark": false,
+  "prompt_sha256": "4c22aeb4eb6337720f32076f2aac3ff8ff3858109f74886017e7c9ccc198f47e",
+  "rejection_code": null,
+  "elapsed_seconds": 7.545,
+  "has_multiple_views": false,
+  "has_hardcoded_subtitles": false
+}

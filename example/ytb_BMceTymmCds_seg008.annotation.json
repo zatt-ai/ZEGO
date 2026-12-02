@@ -1,0 +1,22 @@
+{
+  "tool": null,
+  "view": "first_person",
+  "error": null,
+  "model": "gpt-6-astra",
+  "usage": {
+    "total_tokens": 6391,
+    "prompt_tokens": 6135,
+    "completion_tokens": 256
+  },
+  "action": "Tap touchscreen options",
+  "object": "car infotainment touchscreen",
+  "status": "annotated",
+  "caption": "Tap options on the car's infotainment touchscreen, then pick up and hold a smartphone.",
+  "annotated_at": "2026-11-24T05:04:01+00:00",
+  "has_watermark": false,
+  "prompt_sha256": "4c22aeb4eb6337720f32076f2aac3ff8ff3858109f74886017e7c9ccc198f47e",
+  "rejection_code": null,
+  "elapsed_seconds": 10.632,
+  "has_multiple_views": false,
+  "has_hardcoded_subtitles": false
+}

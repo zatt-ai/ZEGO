@@ -1,0 +1,22 @@
+{
+  "tool": null,
+  "view": "overhead",
+  "error": null,
+  "model": "gpt-6-astra",
+  "usage": {
+    "total_tokens": 6370,
+    "prompt_tokens": 6135,
+    "completion_tokens": 235
+  },
+  "action": "Point to",
+  "object": "collage page",
+  "status": "annotated",
+  "caption": "Steady an open art journal and point to details on its collage page, then gesture above it.",
+  "annotated_at": "2026-11-24T13:06:28+00:00",
+  "has_watermark": false,
+  "prompt_sha256": "4c22aeb4eb6337720f32076f2aac3ff8ff3858109f74886017e7c9ccc198f47e",
+  "rejection_code": null,
+  "elapsed_seconds": 8.699,
+  "has_multiple_views": false,
+  "has_hardcoded_subtitles": false
+}

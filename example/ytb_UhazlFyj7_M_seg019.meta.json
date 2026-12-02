@@ -1,0 +1,14 @@
+{
+  "source_video_id": "UhazlFyj7_M",
+  "source_platform": "youtube",
+  "source_interval_us": {
+    "start_us": 743000000,
+    "end_us": 787000000
+  },
+  "duration_ms": 44043,
+  "width": 3840,
+  "height": 2160,
+  "frame_rate": "30/1",
+  "video_codec": "h264",
+  "audio_codec": "aac"
+}

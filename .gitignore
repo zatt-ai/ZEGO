@@ -1,0 +1,21 @@
+# macOS junk
+.DS_Store
+**/.DS_Store
+._*
+**/._*
+.AppleDouble
+.LSOverride
+__MACOSX/
+.Spotlight-V100
+.Trashes
+Icon?
+
+# Python / temp
+__pycache__/
+*.pyc
+*.tmp
+*.swp
+
+# Dataset archive shards (hosted on Hugging Face zatt-ai/ZEGO)
+data/
+*.tar.zst
